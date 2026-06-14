@@ -1,0 +1,6 @@
+{
+  "name": "Live Trading Predictor & Technical Analyzer",
+  "description": "Real-time trading signal predictor and chart analyzer with advanced technical indicators and AI analytics powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
